@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <string name="localTimeLabel">Heure loc : </string>
     <string name="utcLabel">UTC : </string>
     <string name="altitude">Alt.</string>

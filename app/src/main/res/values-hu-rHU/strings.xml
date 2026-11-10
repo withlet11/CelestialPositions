@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="localTimeLabel">"Helyi idő: "</string>
-    <string name="utcLabel">"Világ idő: "</string>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="localTimeLabel">Helyi idő: </string>
+    <string name="utcLabel">Világ idő: </string>
     <string name="altitude">Mag.</string>
     <string name="azimuth">Azmt.</string>
     <string name="commonName">neve</string>

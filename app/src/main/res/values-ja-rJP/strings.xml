@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <string name="localTimeLabel">地方時：</string>
     <string name="utcLabel">世界時：</string>
     <string name="altitude">高度</string>
