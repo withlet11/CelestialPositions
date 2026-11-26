@@ -39,6 +39,7 @@ configure<ApplicationExtension> {
     defaultConfig {
         applicationId = "io.github.withlet11.celestialpositions"
         targetSdk = 37
+        compileSdkMinor = 1
         minSdk = 26
         versionCode = 9
         versionName = "2.3"
